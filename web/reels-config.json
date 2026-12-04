@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "perCollection": 6,
+  "perCollection": 12,
   "collections": [
     {
       "id": "cold-war",
@@ -21,6 +21,46 @@
       "id": "travel",
       "label": "Historical travel",
       "query": "collection:prelinger AND mediatype:movies AND (title:\"Alaska\" OR title:\"Canada\" OR title:\"Vacation\" OR title:\"Travel\")"
+    },
+    {
+      "id": "phones",
+      "label": "Telephone, radio and TV",
+      "query": "collection:prelinger AND mediatype:movies AND (title:\"telephone\" OR title:\"radio\" OR title:\"television\")"
+    },
+    {
+      "id": "roads",
+      "label": "Roads and railways",
+      "query": "collection:prelinger AND mediatype:movies AND (title:\"railroad\" OR title:\"railway\" OR title:\"highway\" OR title:\"automobile\")"
+    },
+    {
+      "id": "food",
+      "label": "Food and farming",
+      "query": "collection:prelinger AND mediatype:movies AND (title:\"farm\" OR title:\"food\" OR title:\"milk\" OR title:\"bread\")"
+    },
+    {
+      "id": "cities",
+      "label": "City life",
+      "query": "collection:prelinger AND mediatype:movies AND (title:\"city\" OR title:\"New York\" OR title:\"San Francisco\")"
+    },
+    {
+      "id": "home",
+      "label": "Homes and design",
+      "query": "collection:prelinger AND mediatype:movies AND (title:\"home\" OR title:\"kitchen\" OR title:\"house\")"
+    },
+    {
+      "id": "computing",
+      "label": "Electronics",
+      "query": "collection:prelinger AND mediatype:movies AND (title:\"computer\" OR title:\"automation\" OR title:\"electronics\")"
+    },
+    {
+      "id": "animation",
+      "label": "Animation",
+      "query": "collection:prelinger AND mediatype:movies AND (title:\"animation\" OR title:\"cartoon\")"
+    },
+    {
+      "id": "aviation",
+      "label": "Flight",
+      "query": "collection:prelinger AND mediatype:movies AND (title:\"airplane\" OR title:\"aviation\" OR title:\"airport\")"
     }
   ]
 }

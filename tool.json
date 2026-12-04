@@ -1,7 +1,7 @@
 {
   "id": "mediaechoes",
   "title": "Media Echoes",
-  "description": "Find old digital media and explore curated public-domain-labelled films with shuffle and private playlists.",
+  "description": "Browse historical films by decade and topic, save a playlist and search for vintage software, games and Canadian footage.",
   "category": "media",
   "tags": [
     "software",
@@ -16,7 +16,7 @@
   "hosting": "project",
   "access": "browser",
   "data_info": {
-    "mode": "live",
-    "detail": "Internet Archive returns catalogue records, previews and file lists when you search."
+    "mode": "mixed",
+    "detail": "A dated Prelinger film selection sits alongside live Internet Archive search, previews and file lists."
   }
 }

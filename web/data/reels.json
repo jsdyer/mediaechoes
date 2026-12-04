@@ -1,8 +1,9 @@
 {
   "schema": "mediaechoes.reels.v1",
-  "checkedAt": "2026-11-25T13:04:42.543131+00:00",
+  "checkedAt": "2026-12-04T19:19:09.592913+00:00",
   "records": [
     {
+      "summary": "Selected for the 2004 National Film Registry of \"culturally, historically and aesthetically significant\" motion pictures. Famous Civil Defense film for children in which Bert the Turtle shows what to do in case of atomic attack.",
       "id": "DuckandC1951",
       "title": "Duck and Cover",
       "year": "1951",
@@ -13,9 +14,10 @@
         "cold-war"
       ],
       "source": "https://archive.org/details/DuckandC1951",
-      "checkedAt": "2026-11-25T13:04:42.543131+00:00"
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
     },
     {
+      "summary": "\"Explains\" the dangers of the atomic bomb, the effects of radiation and how to protect oneself if caught in the open or in the home.",
       "id": "Survival1951",
       "title": "Survival Under Atomic Attack",
       "year": "1951",
@@ -26,9 +28,10 @@
         "cold-war"
       ],
       "source": "https://archive.org/details/Survival1951",
-      "checkedAt": "2026-11-25T13:04:42.543131+00:00"
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
     },
     {
+      "summary": "Frightening civil defense procedure film aimed at Cold War-era elementary school students.",
       "id": "AtomicAl1951",
       "title": "Atomic Alert (Elementary version)",
       "year": "1951",
@@ -39,9 +42,10 @@
         "cold-war"
       ],
       "source": "https://archive.org/details/AtomicAl1951",
-      "checkedAt": "2026-11-25T13:04:42.543131+00:00"
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
     },
     {
+      "summary": "Civil defense film admonishing U.S. city dwellers to stay and fight in case of enemy invasion, rather than evacuate. Filmed in New York and other cities.",
       "id": "OurCitie1951",
       "title": "Our Cities Must Fight",
       "year": "1951",
@@ -52,9 +56,10 @@
         "cold-war"
       ],
       "source": "https://archive.org/details/OurCitie1951",
-      "checkedAt": "2026-11-25T13:04:42.543131+00:00"
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
     },
     {
+      "summary": "This institutional film was designed to promote Chevrolet's corporate citizenship rather than any specific model of automobile. While it forcefully demonstrates how central automobile manufacturing is to the American economy, it even more strikingly shows the effects of the automobile upon our landscape. Bombastic…",
       "id": "American1955",
       "title": "American Harvest (Part I)",
       "year": "1955",
@@ -65,9 +70,10 @@
         "industry"
       ],
       "source": "https://archive.org/details/American1955",
-      "checkedAt": "2026-11-25T13:04:42.543131+00:00"
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
     },
     {
+      "summary": "History, technology and 1950s-era practice of the telegraphy business.",
       "id": "Telegram1956",
       "title": "Telegram for America",
       "year": "1956",
@@ -78,9 +84,10 @@
         "industry"
       ],
       "source": "https://archive.org/details/Telegram1956",
-      "checkedAt": "2026-11-25T13:04:42.543131+00:00"
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
     },
     {
+      "summary": "Chemistry gives birth to new synthetics benefitting women, in this case sheer stockings.",
       "id": "Storyofa1956",
       "title": "Story of a Star, The",
       "year": "1956",
@@ -91,9 +98,10 @@
         "industry"
       ],
       "source": "https://archive.org/details/Storyofa1956",
-      "checkedAt": "2026-11-25T13:04:42.543131+00:00"
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
     },
     {
+      "summary": "This institutional film was designed to promote Chevrolet's corporate citizenship rather than any specific model of automobile. While it forcefully demonstrates how central automobile manufacturing is to the American economy, it even more strikingly shows the effects of the automobile upon our landscape. Bombastic…",
       "id": "American1955_2",
       "title": "American Harvest (Part II)",
       "year": "1955",
@@ -104,9 +112,10 @@
         "industry"
       ],
       "source": "https://archive.org/details/American1955_2",
-      "checkedAt": "2026-11-25T13:04:42.543131+00:00"
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
     },
     {
+      "summary": "Shows writing and editing jobs for newspapers and magazines in the deep analog era.",
       "id": "Journali1940",
       "title": "Journalism",
       "year": "1940",
@@ -117,9 +126,10 @@
         "education"
       ],
       "source": "https://archive.org/details/Journali1940",
-      "checkedAt": "2026-11-25T13:04:42.543131+00:00"
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
     },
     {
+      "summary": "How the system works.",
       "id": "YourSoci1940",
       "title": "Your Social Security",
       "year": "1940",
@@ -130,9 +140,10 @@
         "education"
       ],
       "source": "https://archive.org/details/YourSoci1940",
-      "checkedAt": "2026-11-25T13:04:42.543131+00:00"
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
     },
     {
+      "summary": "School spirit and its social function for teenagers.",
       "id": "WhatAbou1958",
       "title": "What About School Spirit?",
       "year": "1958",
@@ -143,9 +154,10 @@
         "education"
       ],
       "source": "https://archive.org/details/WhatAbou1958",
-      "checkedAt": "2026-11-25T13:04:42.543131+00:00"
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
     },
     {
+      "summary": "Views of the Territory of Alaska.",
       "id": "AlaskaAM1948",
       "title": "Alaska: A Modern Frontier (Revised edition)",
       "year": "1948",
@@ -156,9 +168,10 @@
         "travel"
       ],
       "source": "https://archive.org/details/AlaskaAM1948",
-      "checkedAt": "2026-11-25T13:04:42.543131+00:00"
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
     },
     {
+      "summary": "Typical activities of Alaskan Eskimo life throughout a long winter.",
       "id": "EskimosW1950",
       "title": "Eskimos: Winter in Western Alaska",
       "year": "1950",
@@ -169,9 +182,10 @@
         "travel"
       ],
       "source": "https://archive.org/details/EskimosW1950",
-      "checkedAt": "2026-11-25T13:04:42.543131+00:00"
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
     },
     {
+      "summary": "Home movie showing travels to key U.S. tourist destinations, mostly by air.",
       "id": "TravelCi1947",
       "title": "[Amateur film: \"Travel/Cities\"]",
       "year": "1947",
@@ -182,7 +196,959 @@
         "travel"
       ],
       "source": "https://archive.org/details/TravelCi1947",
-      "checkedAt": "2026-11-25T13:04:42.543131+00:00"
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Collection of TV commercials significant to the history and development of TV as an advertising medium.",
+      "id": "ClassicT1948",
+      "title": "Classic Television Commercials (Part I)",
+      "year": "1948",
+      "creator": "Various",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "phones"
+      ],
+      "source": "https://archive.org/details/ClassicT1948",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Examples of broadcast advertising from the 1950s and 1960s.",
+      "id": "Televisi1960",
+      "title": "Television Commercials (1950s-1960s)",
+      "year": "1950",
+      "creator": "Various",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "phones"
+      ],
+      "source": "https://archive.org/details/Televisi1960",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Collection of TV commercials significant to the history and development of TV as an advertising medium.",
+      "id": "ClassicT1948_5",
+      "title": "Classic Television Commercials (Part V)",
+      "year": "1948",
+      "creator": "Various",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "phones"
+      ],
+      "source": "https://archive.org/details/ClassicT1948_5",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Collection of TV commercials significant to the history and development of TV as an advertising medium.",
+      "id": "ClassicT1948_3",
+      "title": "Classic Television Commercials (Part III)",
+      "year": "1948",
+      "creator": "Various",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "phones"
+      ],
+      "source": "https://archive.org/details/ClassicT1948_3",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Collection of TV commercials significant to the history and development of TV as an advertising medium.",
+      "id": "ClassicT1948_8",
+      "title": "Classic Television Commercials (Part VIII)",
+      "year": "1948",
+      "creator": "Various",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "phones"
+      ],
+      "source": "https://archive.org/details/ClassicT1948_8",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Early technology to enable the channel-surfer.",
+      "id": "Televisi1961",
+      "title": "Television Remote Control (Tuner)",
+      "year": "1961",
+      "creator": "Handy (Jam) Organization",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "phones"
+      ],
+      "source": "https://archive.org/details/Televisi1961",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Collection of TV commercials significant to the history and development of TV as an advertising medium.",
+      "id": "ClassicT1948_2",
+      "title": "Classic Television Commercials (Part II)",
+      "year": "1948",
+      "creator": "Various",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "phones"
+      ],
+      "source": "https://archive.org/details/ClassicT1948_2",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Collection of TV commercials significant to the history and development of TV as an advertising medium.",
+      "id": "ClassicT1948_4",
+      "title": "Classic Television Commercials (Part IV)",
+      "year": "1948",
+      "creator": "Various",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "phones"
+      ],
+      "source": "https://archive.org/details/ClassicT1948_4",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Collection of TV commercials significant to the history and development of TV as an advertising medium.",
+      "id": "ClassicT1948_7",
+      "title": "Classic Television Commercials (Part VII)",
+      "year": "1948",
+      "creator": "Various",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "phones"
+      ],
+      "source": "https://archive.org/details/ClassicT1948_7",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Collection of TV commercials significant to the history and development of TV as an advertising medium.",
+      "id": "ClassicT1948_6",
+      "title": "Classic Television Commercials (Part VI)",
+      "year": "1948",
+      "creator": "Various",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "phones"
+      ],
+      "source": "https://archive.org/details/ClassicT1948_6",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Employee orientation film for telephone company workers explaining structure and corporate values of the Bell System. With excellent footage of communications workers and everyday life, in Technicolor.",
+      "id": "Townandt1950",
+      "title": "Town and the Telephone, The",
+      "year": "1950",
+      "creator": "Murphy (Owen) Productions",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "phones"
+      ],
+      "source": "https://archive.org/details/Townandt1950",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "View of the radio industry as it existed in 1940, showing potential occupations at every level. Introduces the new industry of television, emphasizing its need for specially skilled workers. Useful imagery of the electronic media in the pre-World War II era.",
+      "id": "Radioand1940",
+      "title": "Radio and Television",
+      "year": "1940",
+      "creator": "Holmes (Burton) Films, Inc.",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "phones"
+      ],
+      "source": "https://archive.org/details/Radioand1940",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "A Greyhound bus transports us through the landscape of American mythology. Directed by Harold Schuster. Director of Photography: Jerry Fairbanks. Screenplay: Charles L. Tedford, Leo S. Rosencrans. Film Editor: Milton Kleinberg. Art Director: Theobold Holsopple. Production Supervisor: John McKennon. Musical…",
+      "id": "FreedomH1956",
+      "title": "Freedom Highway (Part I)",
+      "year": "1956",
+      "creator": "Fairbanks (Jerry) Productions",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "roads"
+      ],
+      "source": "https://archive.org/details/FreedomH1956",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Operations of the Southern Pacific Railroad, with many images of the territory that it serves. With excellent footage of snow management and removal operations in the Sierra Nevada mountains.",
+      "id": "ThisIsMy1940",
+      "title": "This Is My Railroad (Part I)",
+      "year": "1940",
+      "creator": "Unknown",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "roads"
+      ],
+      "source": "https://archive.org/details/ThisIsMy1940",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "A Greyhound bus transports us through the landscape of American mythology. Directed by Harold Schuster. Director of Photography: Jerry Fairbanks. Screenplay: Charles L. Tedford, Leo S. Rosencrans. Film Editor: Milton Kleinberg. Art Director: Theobold Holsopple. Production Supervisor: John McKennon. Musical…",
+      "id": "FreedomH1956_2",
+      "title": "Freedom Highway (Part II)",
+      "year": "1956",
+      "creator": "Fairbanks (Jerry) Productions",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "roads"
+      ],
+      "source": "https://archive.org/details/FreedomH1956_2",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Operations of the Southern Pacific Railroad, with many images of the territory that it serves. With excellent footage of snow management and removal operations in the Sierra Nevada mountains.",
+      "id": "ThisIsMy1940_2",
+      "title": "This Is My Railroad (Part II)",
+      "year": "1940",
+      "creator": "Unknown",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "roads"
+      ],
+      "source": "https://archive.org/details/ThisIsMy1940_2",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Everything there is to know about the New York, New Haven and Hartford Railroad.",
+      "id": "GreatRai1942",
+      "title": "Great Railroad at Work, A (Part I)",
+      "year": "1942",
+      "creator": "Handy (Jam) Organization",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "roads"
+      ],
+      "source": "https://archive.org/details/GreatRai1942",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Dedication of the western terminus of the Lincoln Highway (old U.S. 30), the legendary transcontinental route, in Lincoln Park, San Francisco.",
+      "id": "LincolnH1915",
+      "title": "[Lincoln Highway Dedication]",
+      "year": "1915",
+      "creator": "Unknown",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "roads"
+      ],
+      "source": "https://archive.org/details/LincolnH1915",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Major steps in the construction of a two-lane (pre-Interstate) highway.",
+      "id": "Building1948",
+      "title": "Building a Highway",
+      "year": "1948",
+      "creator": "Encyclopaedia Britannica Films, Inc.",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "roads"
+      ],
+      "source": "https://archive.org/details/Building1948",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Everything there is to know about the New York, New Haven and Hartford Railroad.",
+      "id": "GreatRai1942_2",
+      "title": "Great Railroad at Work, A (Part II)",
+      "year": "1942",
+      "creator": "Handy (Jam) Organization",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "roads"
+      ],
+      "source": "https://archive.org/details/GreatRai1942_2",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Everything there is to know about the New York, New Haven and Hartford Railroad.",
+      "id": "GreatRai1942_3",
+      "title": "Great Railroad at Work, A (Part III)",
+      "year": "1942",
+      "creator": "Handy (Jam) Organization",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "roads"
+      ],
+      "source": "https://archive.org/details/GreatRai1942_3",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Railroad transporting tourists to top of Marin County's highest peak.",
+      "id": "MountTam1917",
+      "title": "[Mount Tamalpais Gravity Railroad]",
+      "year": "1917",
+      "creator": "Unknown",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "roads"
+      ],
+      "source": "https://archive.org/details/MountTam1917",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Shows graphically how one should check his bike for mechanical soundness and how to keep it in good running condition. Pictures a boy and a girl demonstrating the importance of knowing the correct bicycle rules and regulations before riding in traffic and how to ride safely.",
+      "id": "BicycleToday",
+      "title": "Bicycle Today - Automobile Tomorrow",
+      "year": "1969",
+      "creator": "",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "roads"
+      ],
+      "source": "https://archive.org/details/BicycleToday",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Opening of California State Highway 101 at San Francisco, with 50,000 people in attendance; parade of automobiles from San Francisco Civic Center; Mayor James \"Sunny Jim\" Rolph of San Francisco; Mayor Taylor of San Mateo; county supervisors; Queen Clara Carli; aerial views of highway and air-to-air shots of airplane…",
+      "id": "Californ1929",
+      "title": "[California State Highway 101 Opening]",
+      "year": "1929",
+      "creator": "Unknown",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "roads"
+      ],
+      "source": "https://archive.org/details/Californ1929",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Scenes from the daily life of a Texas farm family.",
+      "id": "TexasFar1952",
+      "title": "[Amateur film: Texas Farm Family]",
+      "year": "1952",
+      "creator": "Unknown",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "food"
+      ],
+      "source": "https://archive.org/details/TexasFar1952",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Importance of nutrition in wartime.",
+      "id": "FoodforF1943",
+      "title": "Food for Fighters",
+      "year": "1943",
+      "creator": "U.S. Office of War Information",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "food"
+      ],
+      "source": "https://archive.org/details/FoodforF1943",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "",
+      "id": "wonder_bread",
+      "title": "Wonder Bread Commercial",
+      "year": "",
+      "creator": "",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "food"
+      ],
+      "source": "https://archive.org/details/wonder_bread",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Beech-Nut Baby Food TV Commercial",
+      "id": "Beech-NutBab",
+      "title": "Beech-Nut Baby Food Commercial",
+      "year": "1960",
+      "creator": "",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "food"
+      ],
+      "source": "https://archive.org/details/Beech-NutBab",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "County Fair Bread Commercial",
+      "id": "CountyFairBa",
+      "title": "County Fair Bread Commercial",
+      "year": "",
+      "creator": "",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "food"
+      ],
+      "source": "https://archive.org/details/CountyFairBa",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Baggies food wrap commercial",
+      "id": "BaggiesFoodW",
+      "title": "Baggies Food Wrap Commercial",
+      "year": "",
+      "creator": "",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "food"
+      ],
+      "source": "https://archive.org/details/BaggiesFoodW",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "0736 PA8910 Sunbeam Bread TV Commercials \"John Engel, 1953-1957\"; was PA-3992",
+      "id": "sunbeam_commercial_1",
+      "title": "Sunbeam Bread Commercial #1",
+      "year": "",
+      "creator": "",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "food"
+      ],
+      "source": "https://archive.org/details/sunbeam_commercial_1",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Chickens, ducks, geese and turkeys.",
+      "id": "Poultryo1937",
+      "title": "Poultry on the Farm",
+      "year": "1937",
+      "creator": "ERPI Classroom Films, Inc.",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "food"
+      ],
+      "source": "https://archive.org/details/Poultryo1937",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "",
+      "id": "sunbeam_commercial_5",
+      "title": "Sunbeam Bread Commercial #5",
+      "year": "",
+      "creator": "",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "food"
+      ],
+      "source": "https://archive.org/details/sunbeam_commercial_5",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Children visit their uncle's dairy farm.",
+      "id": "UncleJim1963",
+      "title": "Uncle Jim's Dairy Farm",
+      "year": "1963",
+      "creator": "Handy (Jam) Organization",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "food"
+      ],
+      "source": "https://archive.org/details/UncleJim1963",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Fischers Bread Commercial",
+      "id": "FischersBrea",
+      "title": "Fischers Bread Commercial",
+      "year": "",
+      "creator": "",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "food"
+      ],
+      "source": "https://archive.org/details/FischersBrea",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "How a New York City school district promoted racial integration and intergroup tolerance.",
+      "id": "LetUsBre1954",
+      "title": "Let Us Break Bread Together (Part I)",
+      "year": "1954",
+      "creator": "Film Production Unit, Bureau of AV Instruction",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "food"
+      ],
+      "source": "https://archive.org/details/LetUsBre1954",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "",
+      "id": "tmp_50168",
+      "title": "San Francisco Earthquake footage",
+      "year": "",
+      "creator": "",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "cities"
+      ],
+      "source": "https://archive.org/details/tmp_50168",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "The Regional Planning Association of America's plea for community chaotic cities and urban sprawl. Directors: Ralph Steiner and Willard Van Dyke. Script: Henwar Rodakiewicz, from an outline by Pare Lorentz. Commentary written by Lewis Mumford. Narrator: Morris Carnovsky. Photography: Ralph Steiner, Willard Van Dyke,…",
+      "id": "CityTheP1939",
+      "title": "City, The (Part I)",
+      "year": "1939",
+      "creator": "American Documentary Films, Inc.",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "cities"
+      ],
+      "source": "https://archive.org/details/CityTheP1939",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Promotional film made for the City of Detroit, an unsuccessful bidder for the Olympic Games. With views of city highways, automobile manufacturing, a diverse population, and social activities, all shot prior to the city's economic decline.",
+      "id": "DetroitC1965",
+      "title": "Detroit: City on the Move",
+      "year": "1965",
+      "creator": "Handy (Jam) Organization",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "cities"
+      ],
+      "source": "https://archive.org/details/DetroitC1965",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Detailed documentation of the \"World of Tomorrow\" in beautiful Kodachrome.",
+      "id": "Medicusc1939_13",
+      "title": "[Amateur film: Medicus collection: New York World's Fair, 1939-40] (Reel 5) (Part II)",
+      "year": "1939",
+      "creator": "Medicus (P.)",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "cities"
+      ],
+      "source": "https://archive.org/details/Medicusc1939_13",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Building the San Francisco-Oakland Bay Bridge.",
+      "id": "Bridging1937",
+      "title": "Bridging San Francisco Bay",
+      "year": "1937",
+      "creator": "Handy (Jam) Organization",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "cities"
+      ],
+      "source": "https://archive.org/details/Bridging1937",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Detailed documentation of the \"World of Tomorrow\" in beautiful Kodachrome. (partially on 4156_HM_Medicus_collection_New_York_Worlds_Fair_1939-40_Reel_6)",
+      "id": "Medicusc1939_2",
+      "title": "[Amateur film: Medicus collection: New York World's Fair, 1939-40] (Reel 2) (Part I)",
+      "year": "1939",
+      "creator": "Medicus (P.)",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "cities"
+      ],
+      "source": "https://archive.org/details/Medicusc1939_2",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Views of destruction taken from a vehicle moving east down Market Street.",
+      "id": "SanFranc1906_2",
+      "title": "San Francisco Earthquake Aftermath, Part 2",
+      "year": "1906",
+      "creator": "N/A",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "cities"
+      ],
+      "source": "https://archive.org/details/SanFranc1906_2",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "The Regional Planning Association of America's plea for community chaotic cities and urban sprawl. Directors: Ralph Steiner and Willard Van Dyke. Script: Henwar Rodakiewicz, from an outline by Pare Lorentz. Commentary written by Lewis Mumford. Narrator: Morris Carnovsky. Photography: Ralph Steiner, Willard Van Dyke,…",
+      "id": "CityTheP1939_2",
+      "title": "City, The (Part II)",
+      "year": "1939",
+      "creator": "American Documentary Films, Inc.",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "cities"
+      ],
+      "source": "https://archive.org/details/CityTheP1939_2",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Chilling post-earthquake footage, shot in the Western Addition and on Market Street in San Francisco. The first sequence (Western Addition) shows a great deal of evocative neighborhood detail from one hundred years ago.",
+      "id": "SanFranc1906_3",
+      "title": "[San Francisco Earthquake Aftermath, Part 3",
+      "year": "1906",
+      "creator": "Unknown",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "cities"
+      ],
+      "source": "https://archive.org/details/SanFranc1906_3",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Cleaning up downtown San Francisco after the conflagration.",
+      "id": "EdisonNe1906",
+      "title": "[Edison Newsreels: San Francisco Earthquake aftermath]",
+      "year": "1906",
+      "creator": "Edison (Thomas A.)",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "cities"
+      ],
+      "source": "https://archive.org/details/EdisonNe1906",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Evocative silent Kodachrome compendium of San Francisco scenes just before the U.S. entered World War II, concentrating on aerials, Chinatown, Market Street, and transportation scenes.",
+      "id": "Summersc1941",
+      "title": "[Amateur film: Summers collection: San Francisco, California, 1941] (Part I)",
+      "year": "1941",
+      "creator": "Summers, John H.",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "cities"
+      ],
+      "source": "https://archive.org/details/Summersc1941",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Screen ad for instant laundry starch.",
+      "id": "TimeSave1936",
+      "title": "Time Savers for House Makers",
+      "year": "1936",
+      "creator": "Unknown",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "home"
+      ],
+      "source": "https://archive.org/details/TimeSave1936",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Shows coffeehouses sponsored by churches and community organizations and how they function as gathering places for countercultural youth.",
+      "id": "CoffeeHo1969",
+      "title": "Coffee House Rendezvous (Part I)",
+      "year": "1969",
+      "creator": "Steeg (Ted) Productions",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "home"
+      ],
+      "source": "https://archive.org/details/CoffeeHo1969",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "0642 PA8611 [Colaci Home Movies: Family 1952-1956]",
+      "id": "colachi_home_movies_2",
+      "title": "Colaci Home Movies: Family 1952-1956 (Part II)",
+      "year": "",
+      "creator": "",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "home"
+      ],
+      "source": "https://archive.org/details/colachi_home_movies_2",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Uses a story about children who are rescued from accidents at home to create an awareness of home safety and provides examples for accident prevention.",
+      "id": "safety_harm_hides",
+      "title": "Safety: Harm Hides at Home",
+      "year": "",
+      "creator": "",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "home"
+      ],
+      "source": "https://archive.org/details/safety_harm_hides",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Principles and maintenance of everyday appliances.",
+      "id": "HomeElec1944",
+      "title": "Home Electrical Appliances",
+      "year": "1944",
+      "creator": "Encyclopaedia Britannica Films",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "home"
+      ],
+      "source": "https://archive.org/details/HomeElec1944",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "A presentation of Stran-Steel Division, Great Lakes Steel Corporation. The film presents a report on advancements in modern construction materials and engineering developments that emerged in the 1930s, particularly focusing on strand steel as a revolutionary building material. It highlights the shift toward modern…",
+      "id": "ReportToHome",
+      "title": "A Report To Home Builders",
+      "year": "",
+      "creator": "Handy (Jam) Organization",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "home"
+      ],
+      "source": "https://archive.org/details/ReportToHome",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Advertising film presenting landmarks, businesses and people of a well-known Philadelphia suburb, one of the planned communities built by William Levitt & Sons.",
+      "id": "OurHomeT1954_2",
+      "title": "Our Home Town: Levittown, Pa.",
+      "year": "1954",
+      "creator": "Unknown",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "home"
+      ],
+      "source": "https://archive.org/details/OurHomeT1954_2",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Tribute to television as servant of the public in the Cold War era.",
+      "id": "WelcomeG1957",
+      "title": "Welcome Guest in the House, A",
+      "year": "1957",
+      "creator": "Unknown",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "home"
+      ],
+      "source": "https://archive.org/details/WelcomeG1957",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "The Colorizer system of paint matching and mixing, with a tribute to the role color consciousness plays in everyday life and modern design.",
+      "id": "ColorHar1956",
+      "title": "Color Harmony for Your Home",
+      "year": "1956",
+      "creator": "Rippey, Henderson and Bucknum, Inc.",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "home"
+      ],
+      "source": "https://archive.org/details/ColorHar1956",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Four years in the lives of four home economics students at Iowa State University.",
+      "id": "HomeEcon1951",
+      "title": "Home Economics Story, The (Part I)",
+      "year": "1951",
+      "creator": "Iowa State Teachers' College",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "home"
+      ],
+      "source": "https://archive.org/details/HomeEcon1951",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "How a strong family group helps teenagers learn to form strong friendships.",
+      "id": "Friendsh1949",
+      "title": "Friendship Begins At Home",
+      "year": "1949",
+      "creator": "Coronet Instructional Films",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "home"
+      ],
+      "source": "https://archive.org/details/Friendsh1949",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "0642 PA8611 [Colaci Home Movies: Family 1952-1956]",
+      "id": "colachi_home_movies_1",
+      "title": "Colaci Home Movies: Family 1952-1956 (Part I)",
+      "year": "",
+      "creator": "",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "home"
+      ],
+      "source": "https://archive.org/details/colachi_home_movies_1",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Explains the six basic functions of electronic tubes and shows how each type of tube is used in industrial and military applications.",
+      "id": "electronics_at_work",
+      "title": "Electronics At Work",
+      "year": "1943",
+      "creator": "",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "computing"
+      ],
+      "source": "https://archive.org/details/electronics_at_work",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Cartoon showing how sound motion pictures work, produced by a company that was an innovator in the field. Story by W.E. Erpi (pseudonym for Western Electric, Electrical Research Products Inc.). Directors: F. Lyle Goldman and Max Fleischer. 1 film reel (10 min.) : 16 mm A 1929 animated cartoon which illustrates how…",
+      "id": "FindingH1929",
+      "title": "Finding his voice : an animated cartoon synchronized to voice & sound",
+      "year": "1929",
+      "creator": "Western Electric Company, Inc.",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "animation"
+      ],
+      "source": "https://archive.org/details/FindingH1929",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Tongue-in-cheek horror movie trailer.",
+      "id": "MovieTra1950_2",
+      "title": "Movie Trailers: \"Doomsday\" Horror Animation",
+      "year": "1950",
+      "creator": "Unknown",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "animation"
+      ],
+      "source": "https://archive.org/details/MovieTra1950_2",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Functions of the modern airport, showing all aspects of airline passenger service.",
+      "id": "AirportT1948",
+      "title": "Airport, The",
+      "year": "1948",
+      "creator": "Encyclopaedia Britannica Films",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "aviation"
+      ],
+      "source": "https://archive.org/details/AirportT1948",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Advocates increased airport construction, especially in rural America. Describes the centrality of general aviation to the U.S. economy. With many images of American townscapes, especially in rural areas; small-town airports; and businesspeople using small airplanes to expedite their activities. Tech Director: Chet…",
+      "id": "AirportA1954",
+      "title": "Airport America",
+      "year": "1954",
+      "creator": "Film Originals",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "aviation"
+      ],
+      "source": "https://archive.org/details/AirportA1954",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Near Woodside, California: Aftermath of air crash on Kings Mountain hillside. Newsreel story.",
+      "id": "KingsMou1950",
+      "title": "Kings Mountain Airplane Crash",
+      "year": "1950",
+      "creator": "Universal-International Newsreel",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "aviation"
+      ],
+      "source": "https://archive.org/details/KingsMou1950",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "How airplanes and helicopters help farmers. With excellent Kodachrome footage of cropdusting and crop spraying; insecticides and their application, and pests in action.",
+      "id": "Agricult1955",
+      "title": "Agricultural Aviation",
+      "year": "1955",
+      "creator": "Film Originals",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "aviation"
+      ],
+      "source": "https://archive.org/details/Agricult1955",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Grass Valley, California: Gilmore Bros. and their planes including cabin model that was never flown but designed in 1908.",
+      "id": "GilmoreB1931",
+      "title": "[Gilmore Bros., Aviation Pioneers]",
+      "year": "1931",
+      "creator": "Unknown",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "aviation"
+      ],
+      "source": "https://archive.org/details/GilmoreB1931",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
+    },
+    {
+      "summary": "Charles and Anne Lindbergh land the \"Spirit of St. Louis\" at an unidentified airport, possibly Oakland, and greet spectators, including Henry Ford. Fragment from the Ford Films Weekly, a promotional newsreel produced by the automobile manufacturer.",
+      "id": "FordFilm1928",
+      "title": "[Ford Films Weekly: Charles and Anne Lindbergh Land and Visit Airport]",
+      "year": "1928",
+      "creator": "Ford Films Weekly",
+      "rightsUrl": "https://creativecommons.org/licenses/publicdomain/",
+      "rightsLabel": "Public-domain designation recorded by Internet Archive",
+      "groups": [
+        "aviation"
+      ],
+      "source": "https://archive.org/details/FordFilm1928",
+      "checkedAt": "2026-12-04T19:19:09.592913+00:00"
     }
   ]
 }

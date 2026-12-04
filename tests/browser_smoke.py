@@ -23,6 +23,12 @@ with ThreadingHTTPServer(("127.0.0.1",0), partial(SimpleHTTPRequestHandler,direc
         page.goto(base + '/')
         page.locator('#reels-list article').first.wait_for()
         assert page.locator('#reels-player iframe').count() == 0
+        assert page.locator('#reels-list img').count() == 0
+        page.get_by_role('button',name='San Francisco in the 1900s').click()
+        assert 'arthquake' in page.locator('#reels-list').inner_text()
+        page.get_by_role('button',name='All films',exact=True).click()
+        page.locator('#reels-more').click()
+        assert page.locator('#reels-list article').count() > 6
         page.locator('#reels-group').select_option('cold-war')
         assert page.locator('#reels-list article').count() > 0
         page.get_by_role('button',name='Save to playlist',exact=True).first.click()
