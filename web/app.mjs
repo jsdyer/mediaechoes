@@ -75,10 +75,51 @@ function restore(hash) {
   }
 }
 
+function showCollection(archive) {
+  get("archive-panel").hidden = !archive;
+  get("public-reels").hidden = archive;
+  for(const id of ["film-mode","archive-mode"]) {
+    if ((id==="archive-mode")===archive) get(id).setAttribute("aria-current","page");
+    else get(id).removeAttribute("aria-current");
+  }
+  if (archive) get("reels-player").querySelector("button")?.click();
+}
+
+function syncCollection(){
+  const hash = location.hash;
+  const params = new URLSearchParams(hash.slice(1));
+  if (hash==="#sources") return;
+  showCollection(params.has("query")||params.has("scope")||
+    ["#search-form","#results","#paging","#archive-panel","#query","#refine"].includes(hash));
+}
+window.addEventListener("hashchange",syncCollection);
+for(const a of document.querySelectorAll('a[href="#public-reels"],a[href="#search-form"]')){
+  a.addEventListener("click",e=>{
+    if (e.ctrlKey||e.shiftKey||e.altKey||e.metaKey) return;
+    e.preventDefault();
+    const archive=a.hash==="#search-form";
+    showCollection(archive);
+    const url=new URL(location.href);
+    url.hash=a.hash;
+    history.pushState(null,"",url);
+    get(archive?"query":"reels-query").focus({preventScroll:true});
+    get("search").scrollIntoView({block:"start"});
+  });
+}
+function updateOptions(){
+  const active=["field","scope","phrase","sort","era"].map(get).filter(e=>e.value!==(e.querySelector("option[selected]")||e.options[0]).value).map(e=>e.selectedOptions[0].textContent);
+  if (["creator","from","to","collection","exclude"].some(id=>get(id).value)) active.push("Custom limits");
+  get("archive-applied").textContent=active.length?" · "+active.join(" · "):"";
+}
+form.addEventListener("input",updateOptions);
 function copySearchToAddress(f, p) {
   const hash = new URLSearchParams(Object.entries(f).filter(([,value]) => value));
   if (p !== 1) hash.set("page", String(p));
-  history.replaceState(null, "", "#" + hash.toString());
+  const url=new URL(location.href);
+  url.searchParams.delete("film");
+  url.hash=hash.toString();
+  history.replaceState(null,"",url);
+  updateOptions();
 }
 
 const title = item => strings(item.title)[0] || item.identifier;
@@ -186,7 +227,11 @@ async function showDetails(item) {
   addMeta(fields, "Rights", license ? link("Licence listed by the archive ↗", license) : "See the original item for access and rights information.");
   const listing = element("section");
   listing.append(element("h3", "Listed media and software files"), element("p", "Loading file names from the Archive…", "fine"));
-  detail.replaceChildren(heading, actions, fields, listing);
+  const extra=element("details");
+  extra.append(element("summary","Identifier, subjects & rights"),fields);
+  const byline=[media(item),catalogueDate(item),strings(item.creator)[0]].filter(Boolean);
+  detail.replaceChildren(heading,element("p",byline.join(" · "),"fine"),actions,extra,listing);
+  dialog.scrollTop=0;
   if (!dialog.open) dialog.showModal();
   try {
     const metadata = await getJson(metadataUrl(item.identifier), controller.signal);
@@ -223,18 +268,25 @@ for (const preset of document.querySelectorAll("[data-scope]")) {
     get("query").value = preset.dataset.query || "";
     get("era").value = preset.dataset.era || "all";
     get("sort").value = "relevance";
+    get("suggestions").open=false;
     search(filters());
   });
 }
 get("previous").addEventListener("click", () => { if (page > 1) search(activeFilters, page - 1); });
 get("next").addEventListener("click", () => { if (page < pages) search(activeFilters, page + 1); });
 const initial = new URLSearchParams(location.hash.slice(1));
-restore(initial);
+showCollection(false);
+syncCollection();
+if(initial.has("query")||initial.has("scope"))restore(initial);
+updateOptions();
 get("refine").open = ["from","to","creator","collection","exclude"].some(id => get(id).value);
 get("clear-filters").addEventListener("click", () => {
   request?.abort(); request = null; form.removeAttribute("aria-busy"); form.reset(); get("refine").open = false;
   results.replaceChildren(); get("paging").hidden = get("result-actions").hidden = true;
-  history.replaceState(null,"",location.pathname + location.search);
+  get("search-options").open=false;get("suggestions").open=false;
+  updateOptions();
+  const url=new URL(location.href);
+  url.searchParams.delete("film");url.hash="search-form";history.replaceState(null,"",url);
   setStatus("Enter a search term or use a focused search."); get("query").focus();
 });
 if (initial.has("query") || initial.has("scope")) search(filters(), Number(initial.get("page")));

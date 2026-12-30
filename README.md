@@ -10,6 +10,19 @@ In Public Reels, try City life and the 1900s to find San Francisco earthquake fo
 <!-- /coolcode:guide -->
  Canada-related searches match catalogue text and can include material about Canada or from Canadian institutions; they do not establish production origin. Catalogue dates can differ from original release dates and are optional.
 
+## Find a film or search the Archive
+
+Historical films searches saved Prelinger descriptions as you type. Try
+`Aftermath, Part 2` to find a 1906 San Francisco record. A Film link opens
+one record with its date, player controls and source. The description and
+rights link are under the title. Typing another search leaves the saved record.
+Filters & playlist holds the collection, decade, order, saved list, shortcuts
+and import/export. Playback and stills contact Internet Archive on request.
+
+Full Archive searches live catalogue metadata, including software and images.
+Search filters and Try a search contain the advanced options and presets.
+Existing search fragments and film links open their matching collection.
+
 ## Build
 
 Run `python3 scripts/build.py` and serve the resulting `dist/` directory over HTTP. For example, run `python3 -m http.server --directory dist 8000`. Assets are relative for GitHub Pages project subdirectories.

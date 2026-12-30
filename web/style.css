@@ -86,3 +86,46 @@ dialog::backdrop{background:#17201cbb}
 .reel-card{overflow-wrap:anywhere}
 #reels-more{margin-top:1rem}
 #reels-more[hidden]{display:none}
+
+/* Keep the film-strip mark and use the header space for collection choice. */
+.hero .site{display:flex;align-items:center;justify-content:space-between;gap:.8rem;padding-block:1rem}
+.hero h1{font-size:clamp(1.36rem,3.4vw,2.35rem);margin:0;line-height:1.2}
+.hero a{font-size:.83rem;color:var(--signal);text-align:right}
+main.site{padding-top:.8rem;scroll-margin-top:3.25rem}
+.modes{display:flex;gap:.4rem;margin-bottom:.7rem}
+.modes a{display:flex;justify-content:center;align-items:center;color:var(--pine);padding:.45rem 1rem;min-height:44px;text-decoration:none;font-weight:670;background:var(--soft);border:1px solid #80947a;border-radius:.4rem}
+.modes a[aria-current]{background:var(--forest);color:white}
+.search-row{grid-template-columns:minmax(0,1fr) auto;gap:.45rem}
+.search-row .primary{padding-inline:1rem}
+#search summary,#details summary{cursor:pointer;font-weight:650;color:var(--forest)}
+.bar{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem;justify-content:space-between;padding-top:.5rem;font-size:.88rem}
+#reels-options[open]{flex-basis:100%}
+#reels-options>div{margin:.65rem 0}
+#reels-import{max-width:100%;min-width:0;width:15rem}
+#reels-options label{font-weight:600;font-size:.9rem;min-width:0}
+#applied,#archive-applied{font-weight:450;overflow-wrap:anywhere}
+#reels-images,#reels-reset,#clear-filters{border:0;text-decoration:underline;text-underline-offset:3px;padding:.35rem 0;font-size:.84rem;color:var(--forest);background:transparent;min-height:38px;cursor:pointer}
+#reels-player:empty{margin:0}
+#reels-list{margin:.85rem 0}
+.reel-card{border-top:4px solid var(--forest);padding:.9rem;background:#f5f5e9}
+.reel-card:focus{outline:3px solid #38775d;outline-offset:2px}
+.reel-card h3{font-size:1.18rem;line-height:1.18}
+.reel-card p{margin:.3rem 0}
+.reel-card p:first-of-type{color:var(--forest);font:650 .8rem/1.4 ui-monospace,monospace}
+.reel-card .actions{margin:.8rem 0;gap:.4rem .7rem;font-size:.88rem}
+.reel-card .actions button:first-child{color:var(--signal);background:var(--pine)}
+.reel-card .actions a{margin-block:.25rem}
+.reel-card details{border-top:1px solid var(--rule);padding-top:.5rem;font-size:.88rem}
+#search-options,#suggestions,#detail-body details,#detail-body .actions{margin-top:.65rem}
+#detail-body{overflow-wrap:anywhere}
+#detail-body .fine{font-size:.94rem}
+#detail-body h2{font-size:1.32rem;margin-bottom:.25rem}
+@media(max-width:40rem){
+  .modes a{flex:1;font-size:.85rem;padding-inline:.25rem}
+  .hero a{font-size:.79rem;max-width:6rem}
+  .site{width:calc(100% - 1.4rem)}
+  .panel{padding:.75rem}
+  .bar,.bar button{font-size:.8rem}
+  .media-preview{aspect-ratio:2.65}
+  .meta-grid{grid-template-columns:minmax(0,1fr) minmax(0,2fr)}
+}

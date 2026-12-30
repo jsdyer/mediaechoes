@@ -6,24 +6,61 @@
   <meta name="description" content="Explore historical films by decade and subject, build a playlist and search Internet Archive for Canadian footage, old software and Flash games.">
   <meta name="theme-color" content="#17201c">
   <title>Historical Film and Digital Media Finder · CoolCode</title>
-  <link rel="stylesheet" href="./style.css">
-  <script type="module" src="./app.mjs"></script><script type="module" src="./reels.mjs"></script>
+  <link rel="stylesheet" href="./style.css?v=reels2">
+  <script type="module" src="./app.mjs?v=reels2"></script><script type="module" src="./reels.mjs?v=reels2"></script>
 <script defer src="/assets/tool-metrics.js" referrerpolicy="no-referrer"></script>
 <link rel="canonical" href="https://coolcode.ca/mediaechoes/">
 </head>
 <body>
   <a class="skip" href="#search">Skip to film explorer</a>
-  <header class="masthead"><div class="site"><a class="brand" href="https://coolcode.ca/"><span aria-hidden="true">[cc]</span>CoolCode.ca</a><nav aria-label="Help"><a href="#sources">About the search</a></nav></div></header>
-  <section class="hero" aria-labelledby="title"><div class="site">
-    <p class="eyebrow">Digital media archive</p>
+  <header class="hero"><div class="site">
     <h1 id="title">Media Echoes</h1>
-    <p>Search Internet Archive records for old software, CD-ROMs, Flash games, trailers and other digital media. <a href="#search-form">Jump to the full Archive search</a> for software, images and videos.</p>
-  </div></section>
-  <main class="site" id="search"><section class="panel" id="public-reels" aria-labelledby="reels-heading"><p class="eyebrow">A small cinema of everyday history</p><h2 id="reels-heading">Public Reels</h2><p>Browse the Prelinger Archives by decade or subject. Film descriptions come from the catalogue. Load previews if you want to see stills. Previews and playback contact Internet Archive only when requested.</p><div id="reels-trails" class="actions"></div><p><button id="reels-images" class="secondary" type="button" aria-pressed="false">Load film stills</button></p><div class="filters"><div><label for="reels-group">Film collection</label><select id="reels-group"><option value="">All collections</option></select></div><div><label for="reels-query">Search titles, creators and descriptions</label><input type="search" id="reels-query" maxlength="100"></div><div><label for="reels-era">Catalogue decade</label><select id="reels-era"><option value="">All decades</option></select></div><div><label for="reels-order">Order</label><select id="reels-order"><option value="mix">Across collections</option><option value="old">Oldest dated first</option><option value="new">Newest dated first</option><option value="title">Title</option></select></div><div><label><input type="checkbox" id="reels-saved"> My playlist only</label><span id="reels-count" role="status"></span></div></div><div class="actions"><button type="button" class="secondary" id="reels-shuffle">Shuffle a film</button><button type="button" class="secondary" id="reels-export">Export playlist</button><label class="secondary">Import playlist <input type="file" accept="application/json,.json" id="reels-import"></label></div><p id="reels-status" role="status">Loading the dated film selection…</p><div id="reels-player"></div><div id="reels-list" class="reels-grid"></div><button class="secondary" id="reels-more" type="button" hidden>Show more films</button><p class="fine">Saved film IDs stay on this device. Export a backup before clearing browser data. Catalogue search below covers the wider Archive.</p></section>
+    <a href="#sources">About the search</a>
+  </div></header>
+  <main class="site" id="search">
+    <nav class="modes" aria-label="Choose a collection">
+      <a id="film-mode" href="#public-reels">Historical films</a>
+      <a id="archive-mode" href="#search-form">Full Archive</a>
+    </nav>
+    <section class="panel" id="public-reels" aria-labelledby="reels-heading">
+      <form id="film-search" role="search">
+        <label for="reels-query" id="reels-heading">Find a Prelinger film</label>
+        <div class="search-row">
+          <input type="search" id="reels-query" maxlength="100" placeholder="Try earthquake or television" autocomplete="off" enterkeyhint="search">
+          <button class="primary">Find</button>
+        </div>
+      </form>
+      <div class="bar">
+        <details id="reels-options"><summary>Filters &amp; playlist<span id="applied"></span></summary>
+          <div class="filters"><div><label for="reels-group">Film collection</label><select id="reels-group"><option value="">All collections</option></select></div><div><label for="reels-era">Catalogue decade</label><select id="reels-era"><option value="">All decades</option></select></div><div><label for="reels-order">Order</label><select id="reels-order"><option value="mix">Across collections</option><option value="old">Oldest dated first</option><option value="new">Newest dated first</option><option value="title">Title</option></select></div><div><label><input type="checkbox" id="reels-saved"> My playlist only</label></div></div>
+          <div class="actions">
+            <button type="button" class="secondary" id="reels-export">Export playlist</button>
+            <label class="secondary">Import playlist <input type="file" accept="application/json,.json" id="reels-import"></label>
+          </div>
+          <p class="fine">Saved film IDs stay on this device. Export a backup before clearing browser data.</p>
+          <div id="reels-trails" class="actions"></div>
+        </details>
+        <button id="reels-reset" type="button">Reset</button>
+        <button id="reels-images" class="secondary" type="button" aria-pressed="false">Load film stills</button>
+      </div>
+      <div class="bar">
+        <span id="reels-count" role="status"></span>
+        <button type="button" class="pill" id="reels-shuffle">Shuffle a film</button>
+      </div>
+      <p class="fine">Stills and playback contact Internet Archive on request.</p>
+      <div id="reels-player"></div>
+      <div id="reels-list" class="reels-grid"></div>
+      <button class="secondary" id="reels-more" type="button" hidden>Show more films</button>
+      <p id="reels-status" class="fine" role="status">Loading the dated film selection…</p>
+      <p class="fine">Public Reels uses saved catalogue descriptions. <a href="#search-form">Jump to the full Archive search</a> for old software, CDs, games, images and video.</p>
+    </section>
+    <div id="archive-panel">
     <section class="panel" aria-label="Search archive metadata">
       <form id="search-form" role="search">
-        <label for="query">Search terms</label>
-        <div class="search-row"><input type="search" id="query" maxlength="180" autocomplete="off" placeholder="Try &quot;encyclopedia&quot;, &quot;NFB&quot; or &quot;Flash game&quot;"><button class="primary" type="submit">Search archive</button></div>
+        <label for="query">Find software, games, video or images</label>
+        <div class="search-row"><input type="search" id="query" maxlength="180" autocomplete="off" placeholder="Try &quot;encyclopedia&quot;, &quot;NFB&quot; or &quot;Flash game&quot;"><button class="primary" type="submit" aria-label="Search archive">Search</button></div>
+        <p class="fine">Your search terms go to Internet Archive. Previews load with the results.</p>
+        <details id="search-options"><summary>Search filters<span id="archive-applied"></span></summary>
         <div class="filters">
           <div><label for="field">Look in</label><select id="field"><option value="all">All catalogue fields</option><option value="title" selected>Title</option><option value="creator">Creator</option><option value="subject">Subject</option><option value="identifier">Archive identifier</option></select></div>
           <div><label for="phrase">Match</label><select id="phrase"><option value="words">All words</option><option value="phrase">Phrase in order</option></select></div>
@@ -38,14 +75,16 @@
           <div><label for="collection">Archive collection ID</label><input id="collection" maxlength="140" placeholder="e.g. cdromsoftware"></div>
           <div><label for="exclude">Exclude words or quoted phrases</label><input id="exclude" maxlength="180" placeholder="e.g. trailer demo"></div>
         </div><p class="fine">Custom years override the date preset. Catalogue dates can differ from release dates. A date limit omits undated items.</p></details>
+        </details>
         <button class="secondary" type="button" id="clear-filters">Clear search</button>
       </form>
-      <div class="preset-bar" aria-label="Focused searches"><span>Try a search</span><button class="pill" type="button" data-scope="software" data-query="Myst" data-from="1993" data-to="1993">Myst software · 1993</button><button class="pill" type="button" data-scope="software" data-query="Encarta" data-from="1995" data-to="1995">Encarta software · 1995</button><button class="pill" type="button" data-scope="flash" data-query="Homestar Runner">Homestar Runner · Flash</button><button class="pill" type="button" data-scope="movies" data-query="Halifax">Halifax · film</button><button class="pill" type="button" data-scope="movies" data-query="Vancouver">Vancouver · film</button><button class="pill" type="button" data-scope="movies" data-query="National Film Board">National Film Board · film</button><button class="pill" type="button" data-scope="software" data-query="WordPerfect">WordPerfect · software</button><button class="pill" type="button" data-scope="cdrom" data-query="shareware">shareware · CD-ROM</button><button class="pill" type="button" data-scope="images" data-query="Montreal">Montreal · images</button></div>
+      <details id="suggestions"><summary>Try a search</summary><div class="preset-bar" aria-label="Focused searches"><button class="pill" type="button" data-scope="software" data-query="Myst" data-from="1993" data-to="1993">Myst software · 1993</button><button class="pill" type="button" data-scope="software" data-query="Encarta" data-from="1995" data-to="1995">Encarta software · 1995</button><button class="pill" type="button" data-scope="flash" data-query="Homestar Runner">Homestar Runner · Flash</button><button class="pill" type="button" data-scope="movies" data-query="Halifax">Halifax · film</button><button class="pill" type="button" data-scope="movies" data-query="Vancouver">Vancouver · film</button><button class="pill" type="button" data-scope="movies" data-query="National Film Board">National Film Board · film</button><button class="pill" type="button" data-scope="software" data-query="WordPerfect">WordPerfect · software</button><button class="pill" type="button" data-scope="cdrom" data-query="shareware">shareware · CD-ROM</button><button class="pill" type="button" data-scope="images" data-query="Montreal">Montreal · images</button></div></details>
     </section>
-    <p id="status" class="status" role="status" aria-live="polite">Try a collection above or search for a title you remember.</p>
+    <p id="status" class="status" role="status" aria-live="polite">Search by title or choose another field in Search filters.</p>
     <div id="result-actions" class="results-head" hidden><h2 id="results-heading">Archive matches</h2><a id="archive-search" target="_blank" rel="noopener noreferrer">Open search on Internet Archive ↗</a></div>
     <section id="results" class="media-grid" aria-labelledby="results-heading"></section>
     <nav id="paging" class="pagination" aria-label="Result pages" hidden><button class="secondary" id="previous" type="button">Previous</button><span id="page-label"></span><button class="secondary" id="next" type="button">Next</button></nav>
+    </div>
     <noscript><p class="empty">Turn on JavaScript to search here, or use <a href="https://archive.org/advancedsearch.php">Internet Archive advanced search</a>.</p></noscript>
     <aside class="panel source" id="sources"><h2>About these records</h2><p>Search, previews and item metadata are supplied live by the <a href="https://archive.org/">Internet Archive</a>. Search terms go to the Archive. Results reflect its catalogue metadata, and access to a file depends on the item.</p><p>Use an item's original page for its viewer, available files and rights information. A matching record can be a later upload, a rerelease or an incomplete copy. Canada-related results match catalogue text.</p></aside>
   </main>
